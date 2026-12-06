@@ -1,0 +1,35 @@
+### Push Swap Stappenplan
+- Stack (you can use both stacks for sorting)
+- Parsing
+    -> toewijzen indexnummers according to sorting mechanism (taktiek van Ali)
+- Operations
+- Sorting algorithms
+- Strategy
+- Output
+    -> Operations
+    -> Bench
+- Helperunctions
+
+
+
+
+### To do list 
+Sybren: Research & Build Stack, Bench
+Nathi: Research & Build Parsing, watch for flags, convert chars into int.
+
+
+
+### Losse Notitie
+Double linked list.
+Every (n) node holds 1 int.
+n -> value
+n -> previous
+n -> next.
+
+exit   system call
+free   system call
+
+
+leuke graphics voor sorting algorithms:
+-> sortvisualizer.com.
+-> algomasterio (instagram)
