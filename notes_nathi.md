@@ -14,22 +14,26 @@
 
 
 ### To do list 
-Sybren: Research & Build Stack, Bench
-Nathi: Research & Build Parsing, watch for flags, convert chars into int.
+ - Sybren: Research & Build Stack, Bench
+ - Nathi: Research & Build Parsing, watch for flags,convert chars to int.
 
 
 
 ### Losse Notitie
-Double linked list.
+
+# Double linked list
+
 Every (n) node holds 1 int.
-n -> value
-n -> previous
-n -> next.
 
-exit   system call
-free   system call
+ - n -> value
+ - n -> previous
+ - n -> next.
+
+# Cleaning
+ - exit   system call
+ - free   system call
 
 
-leuke graphics voor sorting algorithms:
+ # Leuke graphics voor sorting algorithms:
 -> sortvisualizer.com.
 -> algomasterio (instagram)
