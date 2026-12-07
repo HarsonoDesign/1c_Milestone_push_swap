@@ -12,7 +12,7 @@
 - Output
      - Operations
      - Bench
-- Helperunctions
+- Helperfunctions
 
 
 
