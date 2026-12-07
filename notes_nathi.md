@@ -39,7 +39,10 @@
 * Keep core algorithm and operation logic clean, modular, and easy to debug.
 <br><br><br>
 
-
+# Work Distribution
+ - Sybren: Research and Development
+ - Nathi: Time Management and Development
+ <br><br><br>
 
 # To do list 
  - Sybren: Research & Build Stack, Bench
