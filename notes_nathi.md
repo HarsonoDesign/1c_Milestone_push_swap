@@ -24,10 +24,9 @@
 ### Double linked list
 
 Every node(n) holds 1 int.
-
- - n -> content
  - n -> previous
- - n -> next.
+ - n -> content
+ - n -> next
 
 ### Cleaning
  - exit   system call
