@@ -1,4 +1,4 @@
-# __Push_Swap_Roadmap________________________________________
+# ___________________________________________________Push_Swap_Roadmap_
 ### 1__Stack
 
 * Two stacks: **Stack A** (holds input numbers to sort) and **Stack B** (auxiliary workspace).
@@ -37,20 +37,20 @@
 
 <br><br><br>
 
-# __Work_Distribution_________________________________________
+# ___________________________________________________Work_Distribution_
  - Sybren: Research and Development
  - Nathi: Progress, Time Management and Development
 
  <br><br><br>
 
-# __To_do_list___week_1________________________________________
+# ___________________________________________________To_do_list___week_1_
  - Sybren: Research Bench & Build Stack
  - Nathi: Develop Action Plan & Build Parsing, watch for flags, convert chars to int.
 
 <br><br><br>
 
 
-# __Miscellaneous_Notes_________________________________________
+# ___________________________________________________Miscellaneous_Notes_
 
 ### Double linked list
 
@@ -59,11 +59,11 @@ Every node(n) holds 1 int.
  - n -> content
  - n -> next
 
-### __Cleaning__________________________________________________
+### ___________________________________________________Cleaning_
  - exit   system call
  - free   system call
 
 
- ### __Cool_graphics_for_sorting_algorithms_____________________
+ ### ___________________________________________________Cool_graphics_for_sorting_algorithms_
  - sortvisualizer.com.
  - algomasterio (instagram)
