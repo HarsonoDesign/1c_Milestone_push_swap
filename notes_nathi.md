@@ -76,3 +76,15 @@ Every node(n) holds 1 int.
 
  - sortvisualizer.com.
  - algomasterio (instagram)
+
+<br><br><br>
+
+
+# __________________________TEST BY SYB
+- A
+- B
+- C
+- D
+- E
+- F
+<br>
