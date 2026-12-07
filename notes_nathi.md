@@ -46,7 +46,7 @@
 
 # To do list 
  - Sybren: Research & Build Stack, Bench
- - Nathi: Research & Build Parsing, watch for flags, convert chars to int.
+ - Nathi: Development Action Plan & Build Parsing, watch for flags, convert chars to int.
 <br><br><br>
 
 
