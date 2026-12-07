@@ -73,7 +73,6 @@ Every node(n) holds 1 int.
 
 
  ### __Cool_graphics_for_sorting_algorithms
- <br>
 
  - sortvisualizer.com.
  - algomasterio (instagram)
