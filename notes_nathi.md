@@ -1,4 +1,4 @@
-# _________________________________Push_Swap_Roadmap_
+# __________________________Push_Swap_Roadmap_
 ### 1__Stack
 
 * Two stacks: **Stack A** (holds input numbers to sort) and **Stack B** (auxiliary workspace).
@@ -37,20 +37,20 @@
 
 <br><br><br>
 
-# _________________________________Work_Distribution_
+# __________________________Work_Distribution_
  - Sybren: Research and Development
  - Nathi: Progress, Time Management and Development
 
  <br><br><br>
 
-# _________________________________To_do_list___week_1_
+# __________________________To_do_list___week_1_
  - Sybren: Research Bench & Build Stack
  - Nathi: Develop Action Plan & Build Parsing, watch for flags, convert chars to int.
 
 <br><br><br>
 
 
-# _________________________________Miscellaneous_Notes_
+# __________________________Miscellaneous_Notes_
 
 ### __Double_linked_list_
 
