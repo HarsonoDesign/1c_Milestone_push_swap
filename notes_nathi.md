@@ -1,4 +1,4 @@
-# __________________________Push_Swap_Roadmap_
+# __________________________Push_Swap_Roadmap
 <br>
 
 ### 1__Stack
@@ -39,7 +39,7 @@
 
 <br><br><br>
 
-# __________________________Work_Distribution_
+# __________________________Work_Distribution
 <br>
 
  - Sybren: Research and Development
@@ -47,7 +47,7 @@
 
  <br><br><br>
 
-# __________________________To_do_list___week_1_
+# __________________________To_do_list___week_1
 <br>
 
  - Sybren: Research Bench & Build Stack
@@ -56,24 +56,24 @@
 <br><br><br>
 
 
-# __________________________Miscellaneous_Notes_
+# __________________________Miscellaneous_Notes
 <br>
 
 
-### __Double_linked_list_
+### __Double_linked_list
 
 Every node(n) holds 1 int.
  - n -> previous
  - n -> content
  - n -> next
 
-### __Cleaning_
+### __Cleaning
  - exit   system call
  - free   system call
 
 
- ### __Cool_graphics_for_sorting_algorithms_
+ ### __Cool_graphics_for_sorting_algorithms
  <br>
- 
+
  - sortvisualizer.com.
  - algomasterio (instagram)
