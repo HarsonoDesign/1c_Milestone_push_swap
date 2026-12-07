@@ -19,7 +19,7 @@
 
 
 
-# Losse Notitie
+# Losse Notities
 
 ### Double linked list
 
@@ -35,5 +35,5 @@ Every (n) node holds 1 int.
 
 
  ### Leuke graphics voor sorting algorithms:
--> sortvisualizer.com.
--> algomasterio (instagram)
+ - sortvisualizer.com.
+ - algomasterio (instagram)
