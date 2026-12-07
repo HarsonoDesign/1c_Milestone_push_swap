@@ -35,8 +35,6 @@
 
 ### Helper Functions
 
-* Small reusable utilities: stack initialization, push/pop/node creation, sorted-check, min/max/index lookup, and memory cleanup.
-* Keep core algorithm and operation logic clean, modular, and easy to debug.
 <br><br><br>
 
 # Work Distribution
@@ -44,9 +42,9 @@
  - Nathi: Progress, Time Management and Development
  <br><br><br>
 
-# To do list 
- - Sybren: Research & Build Stack, Bench
- - Nathi: Development Action Plan & Build Parsing, watch for flags, convert chars to int.
+# To do list - week 1
+ - Sybren: Research Bench & Build Stack
+ - Nathi: Develop Action Plan & Build Parsing, watch for flags, convert chars to int.
 <br><br><br>
 
 
