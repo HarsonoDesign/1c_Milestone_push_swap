@@ -15,7 +15,7 @@
 
 # To do list 
  - Sybren: Research & Build Stack, Bench
- - Nathi: Research & Build Parsing, watch for flags,convert chars to int.
+ - Nathi: Research & Build Parsing, watch for flags, convert chars to int.
 
 
 
@@ -23,9 +23,9 @@
 
 ### Double linked list
 
-Every (n) node holds 1 int.
+Every node(n) holds 1 int.
 
- - n -> value
+ - n -> content
  - n -> previous
  - n -> next.
 
