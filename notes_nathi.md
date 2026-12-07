@@ -1,13 +1,17 @@
 # Push Swap Stappenplan
 - Stack (you can use both stacks for sorting)
 - Parsing
-    -> toewijzen indexnummers according to sorting mechanism (taktiek van Ali)
+     - toewijzen indexnummers according to sorting mechanism (taktiek van Ali)
 - Operations
 - Sorting algorithms
+     - Adaptive
+     - Complex
+     - Intermediate
+     - Simple
 - Strategy
 - Output
-    -> Operations
-    -> Bench
+     - Operations
+     - Bench
 - Helperunctions
 
 
